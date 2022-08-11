@@ -3,6 +3,9 @@
 **Outliner Shortcuts** is an editor only plugin that allows the binding of shortcuts to some basic *World Outliner* functions like `Collapse All` and `Expand All`, and a new function `Collapse to Root` was also added.  
 Another functionality of the plugin is to automatically `Expand`/`Collapse`/`Collapse to Root` the *World Outliner* when a Map opens.
 
+To install the plugin manually, please follow the instructions on this page:  
+https://github.com/Voulz/OutlinerShortcuts/wiki/Install-the-plugin
+
 # Binding Shortcuts
 
 Open the **Editor Preferences** (`Edit > Editor Preferences`).  
