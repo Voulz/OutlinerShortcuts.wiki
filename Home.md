@@ -58,9 +58,10 @@ You can now set a default behavior for the *World Outliner* when a Map opens.
 
 # Changelog
 
-v1.1 (2022 11-21):
+**v1.1 (2022 11-21):**  
 - Added support for UE 5.1 which allows multiple Outliners.  
-v1.0 (2022 08-03):
+
+**v1.0 (2022 08-03):**  
 - Initial Release
 
 # Technical Information
